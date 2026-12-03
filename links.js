@@ -14,6 +14,7 @@
   }
   set("cta-ios", L.appStore, L.appStoreLive, "Télécharger sur");
   set("cta-ios-2", L.appStore, L.appStoreLive, "Télécharger sur");
+  set("cta-ios-3", L.appStore, L.appStoreLive, "Télécharger sur");
   set("cta-play", L.googlePlay, L.googlePlayLive, "Disponible sur");
   ["cta-group", "cta-optin", "cta-play-test"].forEach(function (id, i) {
     var el = document.getElementById(id);
