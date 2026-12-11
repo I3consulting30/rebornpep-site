@@ -169,3 +169,14 @@ footer.site a{color:var(--muted-dark)}
 .phone,.feature .shot{overflow:hidden;isolation:isolate}
 .phone img,.feature .shot img{display:block;width:100%;height:auto;aspect-ratio:390/844;object-fit:cover;background:#fff}
 .feature .shot.doc img{aspect-ratio:auto;object-fit:initial;background:none}
+
+/* Teaser mise à jour */
+.soon{background:var(--rose)}
+.soon-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.soon-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 22px}
+.soon-card h3{font-family:var(--display);font-size:20px;margin:12px 0 6px;color:var(--ink)}
+.soon-card p{margin:0;color:var(--muted);font-size:15px}
+.soon-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--bordeaux);border-radius:999px;padding:4px 10px}
+@media (max-width:900px){.soon-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.soon-grid{grid-template-columns:1fr}}
+.soon .eyebrow{color:var(--sage-ink)}
